@@ -1,0 +1,26 @@
+# Config
+conf/app.conf
+
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+
+# OS/IDE noise
+.DS_Store
+.idea/
+.vscode/
+
+# Go binary
+swaggerTesting
+*.exe
+*.out
+bin/
+build/
+dist/
+
+swagger/
